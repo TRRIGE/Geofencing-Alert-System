@@ -36,8 +36,8 @@ For instructions on prerequisites, local setup, Docker Compose, and testing the 
 
 ## 📹 Video Walkthrough & Demo
 
-* **Link:** *[Link to Loom/Google Drive/YouTube Video here]*
-* **Duration:** 30–45 minutes
+* **Link:** *[https://www.loom.com/share/655fc5fb864947b2913b7da3d838c4b9]*
+* **Duration:** 5 minutes
 * **Topics Covered:**
   * **App Demo:** Creating geofences, registering vehicles, updating positions on the map, receiving real-time WebSocket alerts, and checking historical violations log.
   * **Implementation Deep Dive:** Exploring the project structure, Go database connection/migrations, geospatial point-in-polygon transition checks, WebSocket hub broadcast system, and React state integration.
