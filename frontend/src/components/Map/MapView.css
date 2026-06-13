@@ -1,0 +1,122 @@
+.map-view-wrapper {
+  position: relative;
+  height: 100%;
+  width: 100%;
+  min-height: 450px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.map-container {
+  z-index: 1;
+}
+
+/* Map Toolbar styling */
+.map-toolbar {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 12px 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  border-radius: 30px !important;
+}
+
+.alert-toolbar {
+  border: 1.5px solid rgba(245, 158, 11, 0.3);
+  background: rgba(26, 20, 15, 0.95);
+}
+
+.toolbar-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: var(--text-normal);
+  white-space: nowrap;
+}
+
+.toolbar-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.toolbar-actions button {
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  border-radius: 20px;
+}
+
+/* Custom Vehicle Icon stylings */
+.custom-vehicle-icon {
+  background: none !important;
+  border: none !important;
+}
+
+.vehicle-marker {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.vehicle-marker:hover {
+  transform: scale(1.15);
+}
+
+.vehicle-svg {
+  width: 20px;
+  height: 20px;
+  color: white;
+}
+
+/* Popup content stylings */
+.popup-geofence h3, .popup-vehicle h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-bright);
+  margin-bottom: 6px;
+}
+
+.popup-geofence p, .popup-vehicle p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+
+.popup-geofence .id {
+  font-size: 0.7rem;
+  color: #64748b;
+  display: block;
+  margin-top: 8px;
+}
+
+.popup-geofence .badge {
+  display: inline-block;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  margin-top: 6px;
+}
+
+.popup-vehicle .last-updated {
+  font-size: 0.75rem;
+  color: #64748b;
+  border-top: 1px solid var(--border-color);
+  padding-top: 6px;
+  margin-top: 6px;
+}
+
+/* Draw nodes styling */
+.draw-node {
+  background: none !important;
+  border: none !important;
+}
